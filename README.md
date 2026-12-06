@@ -1,6 +1,6 @@
 # HyperKvasir MES Score Annotations
 
-Additional model-generated MES score annotations for the HyperKvasir dataset.
+Additional MES score annotations for the HyperKvasir dataset.
 Not clinically approved.
 
 - `labels/`: YOLO segmentation annotations, matched by image filename.
